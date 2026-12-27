@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register / Login | Northern Trails Pakistan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Northern Trails logo"><span>Northern Trails</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="register.html" class="active">Register / Login</a></li>
+      </ul>
+    </nav>
+</header>
+<main>
+<h1>Register or Login</h1>
+<div class="forms">
+<form action="register.html" method="get">
+    <h2>Register</h2>
+    <label for="fullname">Full name</label>
+    <input type="text" id="fullname" name="fullname"  required>
+    <label for="remail">Email</label>
+    <input type="email" id="remail" name="remail"  required>
+    <label for="phone">Phone</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{11}" placeholder="03001234567" required>
+    <label for="rpass">Password (8+ characters)</label>
+    <input type="password" id="rpass" minlength="8" required>
+    <label for="city">City</label>
+    <select id="city" name="city"><option>Islamabad</option><option>Rawalpindi</option><option>Lahore</option><option>Karachi</option></select>
+    <button type="submit">Create account</button>
+</form>
+<form action="index.html" method="get">
+    <h2>Login</h2>
+    <label for="lemail">Email</label>
+    <input type="email" id="lemail" name="lemail"  required>
+    <label for="lpass">Password</label>
+    <input type="password" id="lpass"  required>
+    <button type="submit">Login</button>
+</form>
+</div>
+<p><small>Design demonstration only: no accounts are stored.</small></p>
+</main>
+<footer>
+    <p>&copy; 2026 Northern Trails Pakistan | Student project for Applications of ICT</p>
+    <p><a href="contact.html">Contact us</a> | <a href="register.html">Create an account</a></p>
+</footer>
+</body>
+</html>
